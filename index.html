@@ -1,6 +1,44 @@
-<title>416noir</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="416noir — photo and video for corporate, private events and sports. Based in Ajax, Ontario, serving Durham Region and the GTA.">
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>416noir | Photo &amp; Video for Corporate, Events and Sports in Durham Region and the GTA</title>
+<meta name="description" content="Photographer and videographer for corporate events, headshots, private events and sports across Durham Region, Toronto and the GTA. Stills and 4K video from one shooter.">
+<link rel="canonical" href="https://416noir.ca/">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0d0e10">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="416noir">
+<meta property="og:title" content="416noir | Photo &amp; video for corporate, events and sports">
+<meta property="og:description" content="Stills and 4K video from one shooter, across Durham Region, Toronto and the GTA.">
+<meta property="og:url" content="https://416noir.ca/">
+<meta property="og:image" content="https://416noir.ca/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "416noir",
+  "description": "Photo and video for corporate, private events and sports.",
+  "url": "https://416noir.ca/",
+  "image": "https://416noir.ca/assets/share.jpg",
+  "logo": "https://416noir.ca/assets/416noir-logo.png",
+  "email": "hello@416noir.ca",
+  "address": { "@type": "PostalAddress", "addressLocality": "Ajax", "addressRegion": "ON", "addressCountry": "CA" },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Durham Region" },
+    { "@type": "City", "name": "Toronto" },
+    { "@type": "AdministrativeArea", "name": "Greater Toronto Area" }
+  ],
+  "sameAs": ["https://www.instagram.com/416noir/"],
+  "knowsAbout": ["Corporate photography", "Event photography", "Sports photography", "Videography", "Headshots"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -54,6 +92,7 @@ header.nav {
 }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding-block: .85rem; flex-wrap: wrap; }
 /* The logo file is black on white; invert + screen turns it into white line art on the dark page. */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .logo {
   display: block; aspect-ratio: 900 / 816; max-width: 100%;
   background: var(--logo) center / contain no-repeat;
@@ -147,7 +186,7 @@ section { padding-block: var(--s5); border-top: 1px solid var(--rule); }
 .svc ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .45rem; }
 .svc li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px dashed var(--rule); padding-bottom: .45rem; font-size: .95rem; }
 .svc li span:last-child { font: 400 .72rem/1.6 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .1em; white-space: nowrap; }
-.svc a { font: 500 .8rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); text-decoration: none; }
+.svc a { font: 500 .8rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); text-decoration: none; display: inline-block; padding: .9rem 0; }
 .svc a:hover { text-decoration: underline; }
 
 /* ---------- process ---------- */
@@ -163,6 +202,8 @@ section { padding-block: var(--s5); border-top: 1px solid var(--rule); }
 .contact dl { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .6rem 1.5rem; }
 .contact dt { font: 500 .72rem/1.9 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
 .contact dd { margin: 0; overflow-wrap: anywhere; }
+.contact dd a { color: inherit; text-decoration-color: var(--brass); text-underline-offset: .2em; }
+.contact dd a:hover { color: var(--brass); }
 form { display: grid; gap: var(--s2); background: var(--sheet); border: 1px solid var(--rule); padding: var(--s3); }
 .field { display: grid; gap: .4rem; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
@@ -207,6 +248,8 @@ footer .logo { width: 64px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 
+</head>
+<body>
 <header class="nav">
   <div class="wrap">
     <a class="mark" href="#top" aria-label="416noir, back to top"><span class="logo" role="img" aria-label="416noir logo"></span></a>
@@ -221,12 +264,11 @@ footer .logo { width: 64px; }
 
 <main class="wrap" id="top">
   <div class="hero">
-    <h1><span class="logo" role="img" aria-label="416noir"></span></h1>
+    <h1><span class="logo" aria-hidden="true"></span><span class="sr-only">416noir: photo and video for corporate, private events and sports in Durham Region, Toronto and the GTA</span></h1>
     <div class="row">
       <p class="lede">Photo and video for <em>corporate</em>, <em>private events</em> and <em>sports</em>. One shooter, both formats, delivered together.</p>
       <div class="meta">
-        <span class="label">Based in <b>Ajax, Ontario</b></span>
-        <span class="label">Durham Region · Toronto · the GTA</span>
+        <span class="label">Serving <b>Durham Region · Toronto · the GTA</b></span>
         <span class="label">Stills + 4K video</span>
       </div>
     </div>
@@ -392,9 +434,9 @@ footer .logo { width: 64px; }
       <div>
         <h2 class="big" id="contact-h">Have a date? Let's talk.</h2>
         <dl>
-          <dt>Email</dt><dd>hello@416noir.ca</dd>
-          <dt>Instagram</dt><dd>@416noir</dd>
-          <dt>Based in</dt><dd>Ajax, Ontario. Travel across Durham and the GTA included.</dd>
+          <dt>Email</dt><dd><a href="mailto:hello@416noir.ca">hello@416noir.ca</a></dd>
+          <dt>Instagram</dt><dd><a href="https://www.instagram.com/416noir/" rel="me">@416noir</a></dd>
+          <dt>Area</dt><dd>Durham Region, Toronto and the GTA. Travel included.</dd>
         </dl>
       </div>
       <form id="enquiry" novalidate>
@@ -424,7 +466,7 @@ footer .logo { width: 64px; }
 <footer>
   <div class="wrap">
     <span class="logo" role="img" aria-label="416noir logo"></span>
-    <span class="label">© 416noir · Ajax, Ontario</span>
+    <span class="label">© 416noir · Durham Region + the GTA</span>
     <span class="label">Photo · Video · Corporate · Events · Sports</span>
   </div>
 </footer>
@@ -488,3 +530,5 @@ footer .logo { width: 64px; }
   });
 })();
 </script>
+</body>
+</html>
