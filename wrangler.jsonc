@@ -1,0 +1,8 @@
+{
+  "name": "416noir-site",
+  "compatibility_date": "2026-12-23",
+  // Only the contents of ./public are published. Repo files (README, this config, .git) are not.
+  "assets": {
+    "directory": "./public/"
+  }
+}
