@@ -439,7 +439,7 @@ footer .logo { width: 64px; }
           <dt>Area</dt><dd>Durham Region, Toronto and the GTA. Travel included.</dd>
         </dl>
       </div>
-      <form id="enquiry" novalidate>
+      <form id="inquiry" novalidate>
         <div class="two">
           <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
           <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
@@ -456,7 +456,7 @@ footer .logo { width: 64px; }
           <select id="f-need" name="need"><option>Photo and video</option><option>Photo only</option><option>Video only</option></select>
         </div>
         <div class="field"><label for="f-msg">Details</label><textarea id="f-msg" name="message" placeholder="Venue, number of guests or players, anything I should know"></textarea></div>
-        <button type="submit">Send enquiry</button>
+        <button type="submit">Send inquiry</button>
         <p class="note" id="f-note" aria-live="polite"></p>
       </form>
     </div>
@@ -518,7 +518,7 @@ footer .logo { width: 64px; }
   });
 
   // Contact form: connect to a form service (e.g. Formspree) when the site goes live.
-  document.getElementById("enquiry").addEventListener("submit", e => {
+  document.getElementById("inquiry").addEventListener("submit", e => {
     e.preventDefault();
     const note = document.getElementById("f-note");
     const form = e.currentTarget;
