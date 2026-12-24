@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://416noir.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="theme-color" content="#0d0e10">
+<meta name="theme-color" content="#f6efe4">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="416noir">
 <meta property="og:title" content="416noir | Photo &amp; video for corporate, events and sports">
@@ -46,13 +46,13 @@
 /* Layout: contact-sheet. Giant condensed wordmark, then work laid out like frames on a proof sheet,
    each frame captioned with its shoot data. Committed single dark look (noir), no light theme by design. */
 :root {
-  color-scheme: dark;
-  --ink: #0d0e10;          /* page: blue-black, like unexposed film */
-  --sheet: #16181b;        /* raised surface: proof sheet */
-  --rule: #2a2d31;         /* hairlines, frame borders */
-  --silver: #e9e6df;       /* main text: warm silver-gelatin white */
-  --dim: #8d8f92;          /* secondary text */
-  --brass: #c9a25e;        /* accent: arena tungsten / brass */
+  color-scheme: light;
+  --ink: #f6efe4;          /* page: warm cream paper */
+  --sheet: #efe4d2;        /* raised surface: warm sand */
+  --rule: #d9c9b0;         /* hairlines, frame borders */
+  --silver: #2b211a;       /* main text: warm espresso */
+  --dim: #75685b;          /* secondary text */
+  --brass: #9a5a2c;        /* accent: warm copper */
   --display: "Big Shoulders Display", "Oswald", "Arial Narrow", Impact, sans-serif;
   --body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
@@ -91,12 +91,12 @@ header.nav {
   padding-inline: max(16px, env(safe-area-inset-left, 0px));
 }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding-block: .85rem; flex-wrap: wrap; }
-/* The logo file is black on white; invert + screen turns it into white line art on the dark page. */
+/* The logo file is black on white; multiply drops the white so it sits on the cream page. */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .logo {
   display: block; aspect-ratio: 900 / 816; max-width: 100%;
   background: var(--logo) center / contain no-repeat;
-  filter: invert(1); mix-blend-mode: screen;
+  mix-blend-mode: multiply;
 }
 .nav .mark { display: block; width: 46px; }
 .nav ul { list-style: none; display: flex; gap: var(--s3); margin: 0; padding: 0; flex-wrap: wrap; }
