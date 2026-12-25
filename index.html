@@ -225,6 +225,16 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
 footer .logo { width: 64px; }
 
 /* ---------- responsive ---------- */
+/* Client logo row. Hidden until real logos are added (see README). */
+.clients { padding-block: var(--s4); border-block: 1px solid var(--rule); margin-bottom: var(--s5); }
+.clients[hidden] { display: none; }
+.clients h2 { margin: 0 0 var(--s3); font: 500 .72rem/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); text-align: center; }
+.logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s3) var(--s5); }
+.logos li { display: flex; align-items: center; }
+.logos img { display: block; height: 36px; width: auto; max-width: 150px; object-fit: contain; filter: grayscale(1) contrast(.9); opacity: .7; transition: opacity .2s, filter .2s; }
+.logos a:hover img, .logos img:hover { filter: none; opacity: 1; }
+@media (max-width: 900px) { .logos { gap: var(--s3) var(--s4); } .logos img { height: 30px; max-width: 120px; } }
+
 @media (max-width: 900px) {
   .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .services { grid-template-columns: 1fr; }
@@ -273,6 +283,16 @@ footer .logo { width: 64px; }
       </div>
     </div>
   </div>
+
+  <!-- Client logo row. To turn on: add each logo file to assets/clients/, add one <li> per client below
+       (use the client's real name as the alt text), then delete the word "hidden" from the <section> tag.
+       Only list clients who have agreed to be named. -->
+  <section class="clients" id="clients" aria-labelledby="clients-h" hidden>
+    <h2 id="clients-h">Trusted by</h2>
+    <ul class="logos">
+      <!-- <li><img src="assets/clients/example.png" alt="Example Client" loading="lazy" height="36"></li> -->
+    </ul>
+  </section>
 
   <section id="work" aria-labelledby="work-h">
     <div class="head">
