@@ -456,6 +456,7 @@ footer .logo { width: 64px; }
           <select id="f-need" name="need"><option>Photo and video</option><option>Photo only</option><option>Video only</option></select>
         </div>
         <div class="field"><label for="f-msg">Details</label><textarea id="f-msg" name="message" placeholder="Venue, number of guests or players, anything I should know"></textarea></div>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0">
         <button type="submit">Send inquiry</button>
         <p class="note" id="f-note" aria-live="polite"></p>
       </form>
@@ -517,16 +518,39 @@ footer .logo { width: 64px; }
     });
   });
 
-  // Contact form: connect to a form service (e.g. Formspree) when the site goes live.
-  document.getElementById("inquiry").addEventListener("submit", e => {
+  // Contact form: sends to Formspree. Paste your form's URL below (looks like https://formspree.io/f/abcdwxyz).
+  const FORM_ENDPOINT = "";
+  document.getElementById("inquiry").addEventListener("submit", async e => {
     e.preventDefault();
     const note = document.getElementById("f-note");
     const form = e.currentTarget;
+    const btn = form.querySelector("button[type=submit]");
     if (!form.elements.name.value.trim() || !form.elements.email.checkValidity() || !form.elements.email.value) {
       note.textContent = "Add your name and a valid email so I can reply.";
       return;
     }
-    note.textContent = "Thanks. This preview doesn't send yet; email hello@416noir.com directly.";
+    if (!FORM_ENDPOINT) {
+      note.textContent = "Sending isn't switched on yet. Please email hello@416noir.com directly.";
+      return;
+    }
+    // Hidden honeypot field: real people leave it empty.
+    if (form.elements._gotcha && form.elements._gotcha.value) return;
+    btn.disabled = true;
+    note.textContent = "Sending...";
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Accept": "application/json" },
+        body: new FormData(form)
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      note.textContent = "Thanks. Your inquiry is in and I'll reply by email soon.";
+    } catch (err) {
+      note.textContent = "That didn't go through. Please email hello@416noir.com directly.";
+    } finally {
+      btn.disabled = false;
+    }
   });
 })();
 </script>
