@@ -188,6 +188,12 @@ section { padding-block: var(--s5); border-top: 1px solid var(--rule); }
 .svc li span:last-child { font: 400 .72rem/1.6 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .1em; white-space: nowrap; }
 .svc a { font: 500 .8rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); text-decoration: none; display: inline-block; padding: .9rem 0; }
 .svc a:hover { text-decoration: underline; }
+.travel { border-top: 1px solid var(--rule); padding: var(--s3) 0 0; display: grid; grid-template-columns: auto 1fr auto; gap: var(--s3); align-items: center; }
+.travel h3 { margin: 0; font: 800 1.4rem/1 var(--display); text-transform: uppercase; }
+.travel p { margin: 0; color: var(--dim); max-width: 60ch; }
+.travel a { font: 500 .8rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); text-decoration: none; padding: .9rem 0; }
+.travel a:hover { text-decoration: underline; }
+@media (max-width: 760px) { .travel { grid-template-columns: 1fr; gap: var(--s2); } }
 
 /* ---------- process ---------- */
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3); margin: 0; padding: 0; list-style: none; counter-reset: s; }
@@ -266,7 +272,7 @@ footer .logo { width: 64px; }
   <div class="hero">
     <h1><span class="logo" aria-hidden="true"></span><span class="sr-only">416noir: photo and video for corporate, private events and sports in Durham Region, Toronto and the GTA</span></h1>
     <div class="row">
-      <p class="lede">Photo and video for <em>corporate</em>, <em>private events</em> and <em>sports</em>. One shooter, both formats, delivered together.</p>
+      <p class="lede">Photo and video for <em>corporate events</em>, <em>private events</em> and <em>sports</em>, plus <em>travel</em> stories when the trip is the event. One shooter, both formats, delivered together.</p>
       <div class="meta">
         <span class="label">Serving <b>Durham Region · Toronto · the GTA</b></span>
         <span class="label">Stills + 4K video</span>
@@ -417,6 +423,11 @@ footer .logo { width: 64px; }
         <a href="#sports">See sports work →</a>
       </div>
     </div>
+    <div class="travel">
+      <h3>Travel and destination</h3>
+      <p>Heading somewhere worth filming? Resorts, destination weddings, group trips and tourism stories, shot as cinematic video and photos you can post right away.</p>
+      <a href="#contact">Ask about travel work →</a>
+    </div>
   </section>
 
   <section id="process" aria-labelledby="proc-h">
@@ -425,7 +436,7 @@ footer .logo { width: 64px; }
       <li><h3>Tell me the date</h3><p>Send the date, location and what you need covered. I reply within one business day.</p></li>
       <li><h3>Get a quote</h3><p>A fixed price for photo, video or both. No surprise add-ons.</p></li>
       <li><h3>Shoot day</h3><p>I arrive early, scout the light and work around your schedule.</p></li>
-      <li><h3>Delivery</h3><p>Edited photos in about a week, video in two to three, all in one private gallery link.</p></li>
+      <li><h3>Delivery</h3><p>Edited photos in about a week, video in two to three, all in one private gallery link. Annual events? Ask about a repeat-client rate.</p></li>
     </ol>
   </section>
 
@@ -447,7 +458,7 @@ footer .logo { width: 64px; }
         <div class="two">
           <div class="field"><label for="f-type">Type of shoot</label>
             <select id="f-type" name="type">
-              <option>Corporate</option><option>Private event</option><option>Sports</option><option>Something else</option>
+              <option>Corporate</option><option>Private event</option><option>Sports</option><option>Travel or destination</option><option>Something else</option>
             </select>
           </div>
           <div class="field"><label for="f-date">Date</label><input id="f-date" name="date" type="date"></div>
