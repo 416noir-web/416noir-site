@@ -13,3 +13,7 @@ Each project in the "Recent work" section is an `<article class="frame">`. Notes
 - Corporate: `/#corporate`
 - Private events: `/#events`
 - Sports: `/#sports`
+
+## Client logo row
+
+A "Trusted by" row sits under the hero. Put logo files in `assets/clients/`, add one `<li>` per client in the `#clients` section of `index.html` (real client name as the alt text). Only list clients who agreed to be named.
