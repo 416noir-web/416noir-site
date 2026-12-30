@@ -188,6 +188,12 @@ section { padding-block: var(--s5); border-top: 1px solid var(--rule); }
 .svc li span:last-child { font: 400 .72rem/1.6 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .1em; white-space: nowrap; }
 .svc a { font: 500 .8rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); text-decoration: none; display: inline-block; padding: .9rem 0; }
 .svc a:hover { text-decoration: underline; }
+.travel { border-top: 1px solid var(--rule); padding: var(--s3) 0 0; display: grid; grid-template-columns: auto 1fr auto; gap: var(--s3); align-items: center; }
+.travel h3 { margin: 0; font: 800 1.4rem/1 var(--display); text-transform: uppercase; }
+.travel p { margin: 0; color: var(--dim); max-width: 60ch; }
+.travel a { font: 500 .8rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); text-decoration: none; padding: .9rem 0; }
+.travel a:hover { text-decoration: underline; }
+@media (max-width: 760px) { .travel { grid-template-columns: 1fr; gap: var(--s2); } }
 
 /* ---------- process ---------- */
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3); margin: 0; padding: 0; list-style: none; counter-reset: s; }
@@ -276,7 +282,7 @@ footer .logo { width: 64px; }
   <div class="hero">
     <h1><span class="logo" aria-hidden="true"></span><span class="sr-only">416noir: photo and video for corporate, private events and sports in Durham Region, Toronto and the GTA</span></h1>
     <div class="row">
-      <p class="lede">Photo and video for <em>corporate</em>, <em>private events</em> and <em>sports</em>. One shooter, both formats, delivered together.</p>
+      <p class="lede">Photo and video for <em>corporate events</em>, <em>private events</em> and <em>sports</em>, plus <em>travel</em> stories when the trip is the event. One shooter, both formats, delivered together.</p>
       <div class="meta">
         <span class="label">Serving <b>Durham Region · Toronto · the GTA</b></span>
         <span class="label">Stills + 4K video</span>
@@ -297,102 +303,130 @@ footer .logo { width: 64px; }
   <section id="work" aria-labelledby="work-h">
     <div class="head">
       <h2 id="work-h">Recent work</h2>
-      <p>Each project shows the photos and the video from the same shoot, so you see the full package you'd get.</p>
+      <p>A selection of recent photo work from conferences, galas, sports and travel. Video work is coming soon.</p>
     </div>
 
     <div class="filters">
       <nav class="tabs" aria-label="Filter by type of work">
         <a href="#work" data-cat="all">All</a>
         <a href="#corporate" data-cat="corporate">Corporate</a>
-        <a href="#events" data-cat="events">Private events</a>
+        <a href="#events" data-cat="events">Events</a>
         <a href="#sports" data-cat="sports">Sports</a>
+        <a href="#travel" data-cat="travel">Travel</a>
       </nav>
-      <div class="medium" role="group" aria-label="Filter by format">
-        <button type="button" id="m-all" data-medium="all" aria-pressed="true">Photo + video</button>
-        <button type="button" id="m-photo" data-medium="photo" aria-pressed="false">Photo</button>
-        <button type="button" id="m-video" data-medium="video" aria-pressed="false">Video</button>
-      </div>
     </div>
 
     <!--
       HOW TO ADD YOUR WORK
       Each .frame is one item. Set:
-        data-cat     corporate | events | sports
+        data-cat     corporate | events | sports | travel
         data-medium  photo | video
       Photo:  put <img src="photos/your-file.jpg" alt="..."> inside the .shot button (delete the .ph tag).
       Video:  set data-youtube="VIDEO_ID" (the part after watch?v=) or data-vimeo="VIDEO_ID" on the .shot button.
     -->
     <div class="sheet" id="sheet">
-      <article class="frame wide" data-cat="corporate" data-medium="video">
-        <button class="shot" type="button" data-youtube="" aria-label="Play: Durham tech summit recap" style="--g: radial-gradient(120% 90% at 70% 30%, #3a3f47, #121417 70%)">
-          <span class="ph">Placeholder</span><span class="play" aria-hidden="true"></span>
-        </button>
-        <div class="cap"><h3><span class="no">01</span>Durham tech summit · recap film</h3><span class="kind">Video</span></div>
-        <div class="exif">2:10 runtime · 4K · 2 cameras · keynote + breakout sessions</div>
-      </article>
-
       <article class="frame" data-cat="corporate" data-medium="photo">
-        <button class="shot" type="button" aria-label="View: Leadership headshots" style="--g: linear-gradient(160deg, #50535a, #1b1d21 65%)">
-          <span class="ph">Placeholder</span>
+        <button class="shot" type="button" aria-label="Photo: BFUTR conference stage">
+          <img src="photos/bfutr-stage.jpg" alt="Three men posing together on stage in front of the BFUTR conference backdrop" width="1600" height="1067" loading="eager" decoding="async">
         </button>
-        <div class="cap"><h3><span class="no">02</span>Leadership team headshots</h3><span class="kind">Photo</span></div>
-        <div class="exif">85mm · f/2.8 · 1/200s · ISO 100 · on-site studio</div>
-      </article>
-
-      <article class="frame" data-cat="sports" data-medium="photo">
-        <button class="shot" type="button" aria-label="View: Under-17 provincial final" style="--g: radial-gradient(80% 60% at 30% 25%, #a58748 0%, #3a2f1c 35%, #0f0f10 80%)">
-          <span class="ph">Placeholder</span>
-        </button>
-        <div class="cap"><h3><span class="no">03</span>U17 provincial final, under the lights</h3><span class="kind">Photo</span></div>
-        <div class="exif">300mm · f/2.8 · 1/1600s · ISO 3200</div>
-      </article>
-
-      <article class="frame wide" data-cat="sports" data-medium="video">
-        <button class="shot" type="button" data-youtube="" aria-label="Play: Season highlight reel" style="--g: linear-gradient(115deg, #0f1012 20%, #2d3b2e 55%, #5d6b4d 100%)">
-          <span class="ph">Placeholder</span><span class="play" aria-hidden="true"></span>
-        </button>
-        <div class="cap"><h3><span class="no">04</span>Club season highlight reel</h3><span class="kind">Video</span></div>
-        <div class="exif">1:45 runtime · 4K 60p · slow-motion · licensed music</div>
+        <div class="cap"><h3><span class="no">01</span>BFUTR conference stage</h3><span class="kind">Photo</span></div>
+        <div class="exif">Conference · Oct 2019</div>
       </article>
 
       <article class="frame" data-cat="events" data-medium="photo">
-        <button class="shot" type="button" aria-label="View: 50th anniversary dinner" style="--g: radial-gradient(70% 70% at 60% 40%, #6e5434, #241b12 55%, #0e0d0c)">
-          <span class="ph">Placeholder</span>
+        <button class="shot" type="button" aria-label="Photo: CAMH Engage Gala, arrivals">
+          <img src="photos/camh-gala-step-and-repeat.jpg" alt="Four guests in formalwear at the CAMH Engage Gala sponsor wall" width="1600" height="1067" loading="eager" decoding="async">
         </button>
-        <div class="cap"><h3><span class="no">05</span>50th anniversary dinner, Pickering</h3><span class="kind">Photo</span></div>
-        <div class="exif">35mm · f/1.4 · 1/125s · ISO 2500 · available light</div>
-      </article>
-
-      <article class="frame" data-cat="events" data-medium="video">
-        <button class="shot" type="button" data-youtube="" aria-label="Play: Milestone birthday film" style="--g: linear-gradient(200deg, #4a3b4f, #17141a 70%)">
-          <span class="ph">Placeholder</span><span class="play" aria-hidden="true"></span>
-        </button>
-        <div class="cap"><h3><span class="no">06</span>Milestone birthday · short film</h3><span class="kind">Video</span></div>
-        <div class="exif">3:30 runtime · 4K · speeches + candid</div>
-      </article>
-
-      <article class="frame" data-cat="corporate" data-medium="photo">
-        <button class="shot" type="button" aria-label="View: Product launch event" style="--g: linear-gradient(90deg, #121417, #3b4048 50%, #121417)">
-          <span class="ph">Placeholder</span>
-        </button>
-        <div class="cap"><h3><span class="no">07</span>Product launch, Toronto</h3><span class="kind">Photo</span></div>
-        <div class="exif">24–70mm · f/2.8 · 1/250s · ISO 1600</div>
-      </article>
-
-      <article class="frame" data-cat="sports" data-medium="photo">
-        <button class="shot" type="button" aria-label="View: Team portraits" style="--g: radial-gradient(90% 80% at 50% 0%, #3c4652, #101215 70%)">
-          <span class="ph">Placeholder</span>
-        </button>
-        <div class="cap"><h3><span class="no">08</span>Team and individual portraits</h3><span class="kind">Photo</span></div>
-        <div class="exif">50mm · f/4 · 1/200s · ISO 200 · two-light setup</div>
+        <div class="cap"><h3><span class="no">02</span>CAMH Engage Gala, arrivals</h3><span class="kind">Photo</span></div>
+        <div class="exif">Charity gala · Nov 2024</div>
       </article>
 
       <article class="frame" data-cat="events" data-medium="photo">
-        <button class="shot" type="button" aria-label="View: Charity gala" style="--g: linear-gradient(135deg, #1a1612, #57452c 60%, #1a1612)">
-          <span class="ph">Placeholder</span>
+        <button class="shot" type="button" aria-label="Photo: CAMH Engage Gala, guests">
+          <img src="photos/camh-gala-guests.jpg" alt="Four women in evening wear holding drinks at the CAMH Engage Gala" width="1600" height="1067" loading="eager" decoding="async">
         </button>
-        <div class="cap"><h3><span class="no">09</span>Charity gala, Ajax waterfront</h3><span class="kind">Photo</span></div>
-        <div class="exif">70–200mm · f/2.8 · 1/200s · ISO 3200</div>
+        <div class="cap"><h3><span class="no">03</span>CAMH Engage Gala, guests</h3><span class="kind">Photo</span></div>
+        <div class="exif">Charity gala · Nov 2024</div>
+      </article>
+
+      <article class="frame" data-cat="corporate" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: DRLA 6th Annual Fall Conference">
+          <img src="photos/drla-fall-conference.jpg" alt="Two attendees smiling in front of an exhibitor booth at the DRLA Fall Conference" width="1600" height="1067" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">04</span>DRLA 6th Annual Fall Conference</h3><span class="kind">Photo</span></div>
+        <div class="exif">Conference · Oct 2026</div>
+      </article>
+
+      <article class="frame" data-cat="corporate" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: DRLA Judges Dinner">
+          <img src="photos/drla-judges-dinner.jpg" alt="Three guests posing together at the DRLA Judges Dinner" width="1600" height="1067" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">05</span>DRLA Judges Dinner</h3><span class="kind">Photo</span></div>
+        <div class="exif">Dinner · Nov 2026</div>
+      </article>
+
+      <article class="frame" data-cat="sports" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: Football, the snap">
+          <img src="photos/football-snap.jpg" alt="Football players set at the line of scrimmage in front of a packed stand" width="1600" height="1067" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">06</span>Football, the snap</h3><span class="kind">Photo</span></div>
+        <div class="exif">Game day · lights and crowd</div>
+      </article>
+
+      <article class="frame" data-cat="sports" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: Ringside boxing">
+          <img src="photos/boxing-ringside.jpg" alt="Two boxers trading punches in a brightly lit ring, shot from ringside" width="1600" height="1067" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">07</span>Ringside boxing</h3><span class="kind">Photo</span></div>
+        <div class="exif">Boxing card</div>
+      </article>
+
+      <article class="frame" data-cat="sports" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: United Boxing Promotions card">
+          <img src="photos/boxing-united-promotions.jpg" alt="A boxer down on one knee as the referee waves off the other fighter" width="1600" height="1067" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">08</span>United Boxing Promotions card</h3><span class="kind">Photo</span></div>
+        <div class="exif">Boxing · Dec 2024</div>
+      </article>
+
+      <article class="frame" data-cat="travel" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: Giraffes, Kenya">
+          <img src="photos/kenya-giraffes.jpg" alt="Two giraffes standing together in the grassland with acacia trees behind them" width="1600" height="1067" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">09</span>Giraffes, Kenya</h3><span class="kind">Photo</span></div>
+        <div class="exif">Travel · Aug 2025</div>
+      </article>
+
+      <article class="frame" data-cat="travel" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: Harbour from the hills">
+          <img src="photos/harbour-hills.jpg" alt="A sheltered harbour in Antigua with sailboats, seen from forested hills" width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">10</span>Harbour view, Antigua</h3><span class="kind">Photo</span></div>
+        <div class="exif">Travel · Antigua</div>
+      </article>
+
+      <article class="frame" data-cat="travel" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: Beachfront resort from above">
+          <img src="photos/aerial-resort.jpg" alt="Aerial view of a beachfront resort in Cartagena, Colombia with pools and tennis courts" width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">11</span>Beachfront resort, Cartagena, Colombia</h3><span class="kind">Photo</span></div>
+        <div class="exif">Travel · Colombia · aerial</div>
+      </article>
+
+      <article class="frame" data-cat="travel" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: Overwater villas from above">
+          <img src="photos/overwater-villas.jpg" alt="Aerial view of overwater villas in Antigua on a boardwalk over turquoise water" width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">12</span>Overwater villas, Antigua</h3><span class="kind">Photo</span></div>
+        <div class="exif">Travel · Antigua · aerial</div>
+      </article>
+
+      <article class="frame" data-cat="travel" data-medium="photo">
+        <button class="shot" type="button" aria-label="Photo: Snow-dusted ski hill">
+          <img src="photos/snowy-ski-hill.jpg" alt="Cloud over a snow-dusted Whistler forested mountain with ski runs" width="1600" height="1200" loading="lazy" decoding="async">
+        </button>
+        <div class="cap"><h3><span class="no">13</span>Snow-dusted ski hill, Whistler</h3><span class="kind">Photo</span></div>
+        <div class="exif">Travel · Canada · aerial</div>
       </article>
 
       <p class="empty" id="empty" hidden>Nothing here in that format yet. Try “Photo + video”.</p>
@@ -437,6 +471,11 @@ footer .logo { width: 64px; }
         <a href="#sports">See sports work →</a>
       </div>
     </div>
+    <div class="travel">
+      <h3>Travel and destination</h3>
+      <p>Heading somewhere worth filming? Resorts, destination weddings, group trips and tourism stories, shot as cinematic video and photos you can post right away.</p>
+      <a href="#contact">Ask about travel work →</a>
+    </div>
   </section>
 
   <section id="process" aria-labelledby="proc-h">
@@ -445,7 +484,7 @@ footer .logo { width: 64px; }
       <li><h3>Tell me the date</h3><p>Send the date, location and what you need covered. I reply within one business day.</p></li>
       <li><h3>Get a quote</h3><p>A fixed price for photo, video or both. No surprise add-ons.</p></li>
       <li><h3>Shoot day</h3><p>I arrive early, scout the light and work around your schedule.</p></li>
-      <li><h3>Delivery</h3><p>Edited photos in about a week, video in two to three, all in one private gallery link.</p></li>
+      <li><h3>Delivery</h3><p>Edited photos in about a week, video in two to three, all in one private gallery link. Annual events? Ask about a repeat-client rate.</p></li>
     </ol>
   </section>
 
@@ -467,7 +506,7 @@ footer .logo { width: 64px; }
         <div class="two">
           <div class="field"><label for="f-type">Type of shoot</label>
             <select id="f-type" name="type">
-              <option>Corporate</option><option>Private event</option><option>Sports</option><option>Something else</option>
+              <option>Corporate</option><option>Private event</option><option>Sports</option><option>Travel or destination</option><option>Something else</option>
             </select>
           </div>
           <div class="field"><label for="f-date">Date</label><input id="f-date" name="date" type="date"></div>
@@ -476,6 +515,7 @@ footer .logo { width: 64px; }
           <select id="f-need" name="need"><option>Photo and video</option><option>Photo only</option><option>Video only</option></select>
         </div>
         <div class="field"><label for="f-msg">Details</label><textarea id="f-msg" name="message" placeholder="Venue, number of guests or players, anything I should know"></textarea></div>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0">
         <button type="submit">Send inquiry</button>
         <p class="note" id="f-note" aria-live="polite"></p>
       </form>
@@ -495,9 +535,9 @@ footer .logo { width: 64px; }
 (() => {
   const frames = [...document.querySelectorAll(".frame")];
   const tabs = [...document.querySelectorAll(".tabs a")];
-  const mediumBtns = [...document.querySelectorAll(".medium button")];
+  const mediumBtns = [];
   const empty = document.getElementById("empty");
-  const cats = ["corporate", "events", "sports"];
+  const cats = ["corporate", "events", "sports", "travel"];
   let cat = "all", medium = "all";
 
   function apply() {
@@ -512,7 +552,7 @@ footer .logo { width: 64px; }
     mediumBtns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.medium === medium)));
   }
 
-  // Category comes from the link (#corporate, #events, #sports) so each one can be sent to a prospect.
+  // Category comes from the link (#corporate, #events, #sports, #travel) so each one can be sent to a prospect.
   function fromHash(scroll) {
     const h = location.hash.slice(1);
     if (cats.includes(h)) cat = h;
@@ -537,16 +577,39 @@ footer .logo { width: 64px; }
     });
   });
 
-  // Contact form: connect to a form service (e.g. Formspree) when the site goes live.
-  document.getElementById("inquiry").addEventListener("submit", e => {
+  // Contact form: sends to Formspree. Paste your form's URL below (looks like https://formspree.io/f/abcdwxyz).
+  const FORM_ENDPOINT = "https://formspree.io/f/xnpvwavg";
+  document.getElementById("inquiry").addEventListener("submit", async e => {
     e.preventDefault();
     const note = document.getElementById("f-note");
     const form = e.currentTarget;
+    const btn = form.querySelector("button[type=submit]");
     if (!form.elements.name.value.trim() || !form.elements.email.checkValidity() || !form.elements.email.value) {
       note.textContent = "Add your name and a valid email so I can reply.";
       return;
     }
-    note.textContent = "Thanks. This preview doesn't send yet; email hello@416noir.com directly.";
+    if (!FORM_ENDPOINT) {
+      note.textContent = "Sending isn't switched on yet. Please email hello@416noir.com directly.";
+      return;
+    }
+    // Hidden honeypot field: real people leave it empty.
+    if (form.elements._gotcha && form.elements._gotcha.value) return;
+    btn.disabled = true;
+    note.textContent = "Sending...";
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Accept": "application/json" },
+        body: new FormData(form)
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      note.textContent = "Thanks. Your inquiry is in and I'll reply by email soon.";
+    } catch (err) {
+      note.textContent = "That didn't go through. Please email hello@416noir.com directly.";
+    } finally {
+      btn.disabled = false;
+    }
   });
 })();
 </script>
