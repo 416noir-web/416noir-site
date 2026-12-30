@@ -257,12 +257,25 @@ footer .logo { width: 64px; }
 .about .copy a:hover { text-decoration: underline; }
 @media (max-width: 900px) { .about { grid-template-columns: 1fr; gap: var(--s4); } .about figure { max-width: 360px; } }
 
+/* Packages */
+.packages { margin-top: var(--s5); border-top: 1px solid var(--rule); padding-top: var(--s4); }
+.packages h3 { margin: 0 0 var(--s3); font: 800 2rem/1 var(--display); text-transform: uppercase; }
+.pkgs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); list-style: none; margin: 0; padding: 0; }
+.pkgs li { display: grid; gap: .35rem; align-content: start; padding: var(--s3); border: 1px solid var(--rule); background: var(--sheet); }
+.pkgs .name { font: 500 .72rem/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.pkgs .price { font: 900 2.6rem/1 var(--display); color: var(--silver); }
+.pkgs .price small { font: 500 .72rem/1 var(--mono); letter-spacing: .1em; color: var(--dim); text-transform: uppercase; margin-left: .35rem; }
+.pkgs .note { color: var(--dim); font-size: .95rem; }
+.packages .fine { margin: var(--s2) 0 0; color: var(--dim); font-size: .95rem; }
+.packages .fine a { color: var(--brass); text-underline-offset: .2em; }
+
 @media (max-width: 900px) {
   .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .services { grid-template-columns: 1fr; }
   .svc, .svc + .svc { padding: var(--s3) 0; border-left: 0; }
   .svc + .svc { border-top: 1px solid var(--rule); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pkgs { grid-template-columns: 1fr; }
   .contact, .hero { grid-template-columns: 1fr; }
   .hero { gap: var(--s4); padding-top: var(--s4); }
   .hero h1 { width: min(320px, 72vw); }
@@ -313,51 +326,51 @@ footer .logo { width: 64px; }
   <section class="clients" id="clients" aria-labelledby="clients-h">
     <h2 id="clients-h">Trusted by</h2>
     <ul class="logos">
-      <li><img src="assets/clients/clio.png" alt="Clio" class="inv" loading="lazy" width="519" height="186" style="--h:52px"></li>
-      <li><img src="assets/clients/camh-engage.png" alt="CAMH Engage" class="inv" loading="lazy" width="600" height="342" style="--h:60px"></li>
-      <li><img src="assets/clients/durham-region-law.png" alt="Durham Region Law Association" loading="lazy" width="170" height="146" style="--h:60px"></li>
-      <li><img src="assets/clients/ontario-bar-association.png" alt="Ontario Bar Association" loading="lazy" width="642" height="219" style="--h:52px"></li>
       <li><img src="assets/clients/bfutr.png" alt="BFUTR" class="inv" loading="lazy" width="600" height="139" style="--h:44px"></li>
+      <li><img src="assets/clients/camh-engage.png" alt="CAMH Engage" class="inv" loading="lazy" width="600" height="342" style="--h:60px"></li>
+      <li><img src="assets/clients/clio.png" alt="Clio" class="inv" loading="lazy" width="519" height="186" style="--h:52px"></li>
+      <li><img src="assets/clients/durham-region-law.png" alt="Durham Region Law Association" loading="lazy" width="170" height="146" style="--h:60px"></li>
       <li><img src="assets/clients/harbourfront-centre.png" alt="Harbourfront Centre" loading="lazy" width="600" height="73" style="--h:44px"></li>
+      <li><img src="assets/clients/ontario-bar-association.png" alt="Ontario Bar Association" loading="lazy" width="642" height="219" style="--h:52px"></li>
       <li><img src="assets/clients/theatre-under-the-stars.png" alt="Theatre Under the Stars" loading="lazy" width="600" height="310" style="--h:52px"></li>
-      <li><img src="assets/clients/marriott.png" alt="Marriott" loading="lazy" width="600" height="471" style="--h:60px"></li>
+      <li><img src="assets/clients/afrofest.png" alt="Afrofest" class="inv" loading="lazy" width="600" height="107" style="--h:44px"></li>
+      <li><img src="assets/clients/antigua-tourism.png" alt="Antigua and Barbuda Tourism" loading="lazy" width="600" height="273" style="--h:52px"></li>
+      <li><img src="assets/clients/aquabus.png" alt="Aquabus Vancouver" loading="lazy" width="368" height="216" style="--h:60px"></li>
+      <li><img src="assets/clients/atlantis-bahamas.png" alt="Atlantis Paradise Island Bahamas" loading="lazy" width="600" height="137" style="--h:44px"></li>
+      <li><img src="assets/clients/bc-ferries.png" alt="BC Ferries" loading="lazy" width="600" height="95" style="--h:44px"></li>
+      <li><img src="assets/clients/canada-salsa-bachata.png" alt="Canada Salsa &amp; Bachata Congress" loading="lazy" width="600" height="259" style="--h:52px"></li>
+      <li><img src="assets/clients/colombia-tourism.png" alt="Colombia Tourism" loading="lazy" width="468" height="465" style="--h:60px"></li>
+      <li><img src="assets/clients/destination-bc.png" alt="Destination British Columbia" loading="lazy" width="600" height="169" style="--h:44px"></li>
+      <li><img src="assets/clients/durham-carib-fest.png" alt="Durham Caribbean Festival" loading="lazy" width="251" height="164" style="--h:60px"></li>
+      <li><img src="assets/clients/durham-college.png" alt="Durham College" loading="lazy" width="556" height="196" style="--h:52px"></li>
+      <li><img src="assets/clients/h-tasting-lounge.png" alt="H Tasting Lounge" class="inv" loading="lazy" width="574" height="842" style="--h:68px"></li>
       <li><img src="assets/clients/hilton-cartagena.png" alt="Hilton Cartagena" loading="lazy" width="380" height="150" style="--h:52px"></li>
       <li><img src="assets/clients/intercontinental-cartagena.png" alt="InterContinental Cartagena" class="inv" loading="lazy" width="447" height="447" style="--h:52px"></li>
-      <li><img src="assets/clients/westin-bayshore.png" alt="The Westin Bayshore, Vancouver" loading="lazy" width="600" height="233" style="--h:52px"></li>
-      <li><img src="assets/clients/santa-maria-panama.png" alt="The Santa Maria, Panama" class="inv" loading="lazy" width="263" height="316" style="--h:68px"></li>
-      <li><img src="assets/clients/royalton-antigua.png" alt="Royalton CHIC Antigua" loading="lazy" width="600" height="244" style="--h:52px"></li>
-      <li><img src="assets/clients/atlantis-bahamas.png" alt="Atlantis Paradise Island Bahamas" loading="lazy" width="600" height="137" style="--h:44px"></li>
-      <li><img src="assets/clients/nita-lake-lodge.png" alt="Nita Lake Lodge" class="inv" loading="lazy" width="600" height="353" style="--h:60px"></li>
-      <li><img src="assets/clients/msc-cruises.png" alt="MSC Cruises" loading="lazy" width="600" height="216" style="--h:52px"></li>
-      <li><img src="assets/clients/bc-ferries.png" alt="BC Ferries" loading="lazy" width="600" height="95" style="--h:44px"></li>
-      <li><img src="assets/clients/aquabus.png" alt="Aquabus Vancouver" loading="lazy" width="368" height="216" style="--h:60px"></li>
-      <li><img src="assets/clients/sea-to-sky-gondola.png" alt="Sea to Sky Gondola" loading="lazy" width="370" height="133" style="--h:52px"></li>
-      <li><img src="assets/clients/destination-bc.png" alt="Destination British Columbia" loading="lazy" width="600" height="169" style="--h:44px"></li>
-      <li><img src="assets/clients/antigua-tourism.png" alt="Antigua and Barbuda Tourism" loading="lazy" width="600" height="273" style="--h:52px"></li>
       <li><img src="assets/clients/bahamas-tourism.png" alt="The Islands of The Bahamas" loading="lazy" width="285" height="215" style="--h:60px"></li>
-      <li><img src="assets/clients/colombia-tourism.png" alt="Colombia Tourism" loading="lazy" width="468" height="465" style="--h:60px"></li>
-      <li><img src="assets/clients/cuba-tourism.png" alt="Visit Cuba" loading="lazy" width="499" height="305" style="--h:60px"></li>
       <li><img src="assets/clients/jamaica-tourist-board.png" alt="Jamaica Tourist Board" loading="lazy" width="600" height="201" style="--h:52px"></li>
       <li><img src="assets/clients/kenya-tourism.png" alt="Kenya Tourism Board" loading="lazy" width="225" height="222" style="--h:60px"></li>
-      <li><img src="assets/clients/panama-tourism.png" alt="Panamá Tourism" loading="lazy" width="351" height="407" style="--h:68px"></li>
-      <li><img src="assets/clients/lisbon-tourism.png" alt="Turismo de Lisboa" loading="lazy" width="192" height="256" style="--h:68px"></li>
-      <li><img src="assets/clients/afrofest.png" alt="Afrofest" class="inv" loading="lazy" width="600" height="107" style="--h:44px"></li>
-      <li><img src="assets/clients/durham-carib-fest.png" alt="Durham Caribbean Festival" loading="lazy" width="251" height="164" style="--h:60px"></li>
-      <li><img src="assets/clients/salsa-on-st-clair.png" alt="Salsa on St. Clair Street Festival" loading="lazy" width="655" height="572" style="--h:60px"></li>
-      <li><img src="assets/clients/canada-salsa-bachata.png" alt="Canada Salsa &amp; Bachata Congress" loading="lazy" width="600" height="259" style="--h:52px"></li>
-      <li><img src="assets/clients/night-it-up.png" alt="Night It Up!" class="inv" loading="lazy" width="458" height="700" style="--h:68px"></li>
-      <li><img src="assets/clients/h-tasting-lounge.png" alt="H Tasting Lounge" class="inv" loading="lazy" width="574" height="842" style="--h:68px"></li>
-      <li><img src="assets/clients/oshawa-generals.png" alt="Oshawa Generals" loading="lazy" width="600" height="296" style="--h:52px"></li>
-      <li><img src="assets/clients/vanier-cup.png" alt="Vanier Cup" loading="lazy" width="424" height="723" style="--h:68px"></li>
-      <li><img src="assets/clients/oua.png" alt="Ontario University Athletics" loading="lazy" width="487" height="326" style="--h:60px"></li>
-      <li><img src="assets/clients/ocaa.png" alt="OCAA" loading="lazy" width="285" height="93" style="--h:44px"></li>
-      <li><img src="assets/clients/uoft-athletics.png" alt="University of Toronto Athletics" loading="lazy" width="200" height="235" style="--h:68px"></li>
-      <li><img src="assets/clients/ontario-tech.png" alt="Ontario Tech University" loading="lazy" width="600" height="591" style="--h:60px"></li>
-      <li><img src="assets/clients/durham-college.png" alt="Durham College" loading="lazy" width="556" height="196" style="--h:52px"></li>
-      <li><img src="assets/clients/united-promotions.png" alt="United Boxing Promotions" class="inv" loading="lazy" width="600" height="229" style="--h:52px"></li>
-      <li><img src="assets/clients/thicc-boy.png" alt="Thicc Boy Fight Club" loading="lazy" width="600" height="648" style="--h:60px"></li>
       <li><img src="assets/clients/lee-baxter-promo.png" alt="Lee Baxter Promotions" loading="lazy" width="600" height="400" style="--h:60px"></li>
+      <li><img src="assets/clients/marriott.png" alt="Marriott" loading="lazy" width="600" height="471" style="--h:60px"></li>
+      <li><img src="assets/clients/msc-cruises.png" alt="MSC Cruises" loading="lazy" width="600" height="216" style="--h:52px"></li>
+      <li><img src="assets/clients/night-it-up.png" alt="Night It Up!" class="inv" loading="lazy" width="458" height="700" style="--h:68px"></li>
+      <li><img src="assets/clients/nita-lake-lodge.png" alt="Nita Lake Lodge" class="inv" loading="lazy" width="600" height="353" style="--h:60px"></li>
+      <li><img src="assets/clients/ocaa.png" alt="OCAA" loading="lazy" width="285" height="93" style="--h:44px"></li>
+      <li><img src="assets/clients/ontario-tech.png" alt="Ontario Tech University" loading="lazy" width="600" height="591" style="--h:60px"></li>
+      <li><img src="assets/clients/oua.png" alt="Ontario University Athletics" loading="lazy" width="487" height="326" style="--h:60px"></li>
+      <li><img src="assets/clients/oshawa-generals.png" alt="Oshawa Generals" loading="lazy" width="600" height="296" style="--h:52px"></li>
+      <li><img src="assets/clients/panama-tourism.png" alt="Panamá Tourism" loading="lazy" width="351" height="407" style="--h:68px"></li>
       <li><img src="assets/clients/relikks.png" alt="Relikks Cards &amp; Collectibles" loading="lazy" width="600" height="329" style="--h:52px"></li>
+      <li><img src="assets/clients/royalton-antigua.png" alt="Royalton CHIC Antigua" loading="lazy" width="600" height="244" style="--h:52px"></li>
+      <li><img src="assets/clients/salsa-on-st-clair.png" alt="Salsa on St. Clair Street Festival" loading="lazy" width="655" height="572" style="--h:60px"></li>
+      <li><img src="assets/clients/santa-maria-panama.png" alt="The Santa Maria, Panama" class="inv" loading="lazy" width="263" height="316" style="--h:68px"></li>
+      <li><img src="assets/clients/sea-to-sky-gondola.png" alt="Sea to Sky Gondola" loading="lazy" width="370" height="133" style="--h:52px"></li>
+      <li><img src="assets/clients/thicc-boy.png" alt="Thicc Boy Fight Club" loading="lazy" width="600" height="648" style="--h:60px"></li>
+      <li><img src="assets/clients/lisbon-tourism.png" alt="Turismo de Lisboa" loading="lazy" width="192" height="256" style="--h:68px"></li>
+      <li><img src="assets/clients/united-promotions.png" alt="United Boxing Promotions" class="inv" loading="lazy" width="600" height="229" style="--h:52px"></li>
+      <li><img src="assets/clients/uoft-athletics.png" alt="University of Toronto Athletics" loading="lazy" width="200" height="235" style="--h:68px"></li>
+      <li><img src="assets/clients/vanier-cup.png" alt="Vanier Cup" loading="lazy" width="424" height="723" style="--h:68px"></li>
+      <li><img src="assets/clients/cuba-tourism.png" alt="Visit Cuba" loading="lazy" width="499" height="305" style="--h:60px"></li>
+      <li><img src="assets/clients/westin-bayshore.png" alt="The Westin Bayshore, Vancouver" loading="lazy" width="600" height="233" style="--h:52px"></li>
     </ul>
   </section>
 
@@ -531,6 +544,15 @@ footer .logo { width: 64px; }
         </ul>
         <a href="#sports">See sports work →</a>
       </div>
+    </div>
+    <div class="packages" id="packages">
+      <h3>Corporate packages</h3>
+      <ul class="pkgs">
+        <li><span class="name">Half day</span><span class="price">$1,500<small>+ HST</small></span><span class="note">Short events, panels and headshot sessions.</span></li>
+        <li><span class="name">Full day</span><span class="price">$2,800<small>+ HST</small></span><span class="note">Conferences, galas and launches, start to finish.</span></li>
+        <li><span class="name">Two-day conference</span><span class="price">$8,900<small>+ HST</small></span><span class="note">Photo and video, both days, delivered together.</span></li>
+      </ul>
+      <p class="fine">Private events and sports are quoted per project. <a href="#contact">Tell me the date</a> and I'll send a fixed price.</p>
     </div>
     <div class="travel">
       <h3>Travel and destination</h3>
