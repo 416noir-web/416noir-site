@@ -237,11 +237,11 @@ footer .logo { width: 64px; }
 .clients h2 { margin: 0 0 var(--s3); font: 500 .72rem/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); text-align: center; }
 .logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s3) var(--s5); }
 .logos li { display: flex; align-items: center; }
-.logos img { display: block; height: 40px; width: auto; max-width: 150px; object-fit: contain; filter: grayscale(1) contrast(.9); opacity: .7; transition: opacity .2s, filter .2s; }
+.logos img { display: block; height: var(--h, 44px); width: auto; max-width: 190px; object-fit: contain; filter: grayscale(1) brightness(.7) contrast(1.3); opacity: .85; transition: opacity .2s, filter .2s; }
 .logos img.inv { filter: brightness(0); opacity: .6; } /* white-on-transparent logos, shown dark */
-.logos img.inv:hover { opacity: 1; }
 .logos a:hover img, .logos img:hover { filter: none; opacity: 1; }
-@media (max-width: 900px) { .logos { gap: var(--s3) var(--s4); } .logos img { height: 30px; max-width: 120px; } }
+.logos img.inv:hover { filter: brightness(0); opacity: 1; }
+@media (max-width: 900px) { .logos { gap: var(--s3) var(--s4); } .logos img { height: calc(var(--h, 44px) * .7); max-width: 120px; } }
 
 @media (max-width: 900px) {
   .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -298,10 +298,47 @@ footer .logo { width: 64px; }
   <section class="clients" id="clients" aria-labelledby="clients-h">
     <h2 id="clients-h">Trusted by</h2>
     <ul class="logos">
-      <li><img src="assets/clients/bfutr.png" class="inv" alt="BFUTR" loading="lazy" height="36"></li>
-      <li><img src="assets/clients/night-it-up.png" class="inv" alt="Night It Up!" loading="lazy" height="48"></li>
-      <li><img src="assets/clients/united-promotions.png" class="inv" alt="United Boxing Promotions" loading="lazy" height="40"></li>
-      <li><img src="assets/clients/relikks.png" alt="Relikks Cards &amp; Collectibles" loading="lazy" height="52"></li>
+      <li><img src="assets/clients/clio.png" alt="Clio" class="inv" loading="lazy" width="519" height="186" style="--h:52px"></li>
+      <li><img src="assets/clients/camh-engage.png" alt="CAMH Engage" class="inv" loading="lazy" width="600" height="342" style="--h:60px"></li>
+      <li><img src="assets/clients/durham-region-law.png" alt="Durham Region Law Association" loading="lazy" width="170" height="146" style="--h:60px"></li>
+      <li><img src="assets/clients/bfutr.png" alt="BFUTR" class="inv" loading="lazy" width="600" height="139" style="--h:44px"></li>
+      <li><img src="assets/clients/harbourfront-centre.png" alt="Harbourfront Centre" loading="lazy" width="600" height="73" style="--h:44px"></li>
+      <li><img src="assets/clients/theatre-under-the-stars.png" alt="Theatre Under the Stars" loading="lazy" width="600" height="310" style="--h:52px"></li>
+      <li><img src="assets/clients/marriott.png" alt="Marriott" loading="lazy" width="600" height="471" style="--h:60px"></li>
+      <li><img src="assets/clients/hilton-cartagena.png" alt="Hilton Cartagena" loading="lazy" width="380" height="150" style="--h:52px"></li>
+      <li><img src="assets/clients/intercontinental-cartagena.png" alt="InterContinental Cartagena" class="inv" loading="lazy" width="447" height="447" style="--h:52px"></li>
+      <li><img src="assets/clients/westin-bayshore.png" alt="The Westin Bayshore, Vancouver" loading="lazy" width="600" height="233" style="--h:52px"></li>
+      <li><img src="assets/clients/santa-maria-panama.png" alt="The Santa Maria, Panama" class="inv" loading="lazy" width="263" height="316" style="--h:68px"></li>
+      <li><img src="assets/clients/royalton-antigua.png" alt="Royalton CHIC Antigua" loading="lazy" width="600" height="244" style="--h:52px"></li>
+      <li><img src="assets/clients/atlantis-bahamas.png" alt="Atlantis Paradise Island Bahamas" loading="lazy" width="600" height="137" style="--h:44px"></li>
+      <li><img src="assets/clients/nita-lake-lodge.png" alt="Nita Lake Lodge" class="inv" loading="lazy" width="600" height="353" style="--h:60px"></li>
+      <li><img src="assets/clients/msc-cruises.png" alt="MSC Cruises" loading="lazy" width="600" height="216" style="--h:52px"></li>
+      <li><img src="assets/clients/bc-ferries.png" alt="BC Ferries" loading="lazy" width="600" height="95" style="--h:44px"></li>
+      <li><img src="assets/clients/aquabus.png" alt="Aquabus Vancouver" loading="lazy" width="368" height="216" style="--h:60px"></li>
+      <li><img src="assets/clients/sea-to-sky-gondola.png" alt="Sea to Sky Gondola" loading="lazy" width="370" height="133" style="--h:52px"></li>
+      <li><img src="assets/clients/destination-bc.png" alt="Destination British Columbia" loading="lazy" width="600" height="169" style="--h:44px"></li>
+      <li><img src="assets/clients/antigua-tourism.png" alt="Antigua and Barbuda Tourism" loading="lazy" width="600" height="273" style="--h:52px"></li>
+      <li><img src="assets/clients/bahamas-tourism.png" alt="The Islands of The Bahamas" loading="lazy" width="285" height="215" style="--h:60px"></li>
+      <li><img src="assets/clients/colombia-tourism.png" alt="Colombia Tourism" loading="lazy" width="468" height="465" style="--h:60px"></li>
+      <li><img src="assets/clients/cuba-tourism.png" alt="Visit Cuba" loading="lazy" width="499" height="305" style="--h:60px"></li>
+      <li><img src="assets/clients/jamaica-tourist-board.png" alt="Jamaica Tourist Board" loading="lazy" width="600" height="201" style="--h:52px"></li>
+      <li><img src="assets/clients/kenya-tourism.png" alt="Kenya Tourism Board" loading="lazy" width="225" height="222" style="--h:60px"></li>
+      <li><img src="assets/clients/panama-tourism.png" alt="Panamá Tourism" loading="lazy" width="351" height="407" style="--h:68px"></li>
+      <li><img src="assets/clients/afrofest.png" alt="Afrofest" class="inv" loading="lazy" width="600" height="107" style="--h:44px"></li>
+      <li><img src="assets/clients/canada-salsa-bachata.png" alt="Canada Salsa &amp; Bachata Congress" loading="lazy" width="600" height="259" style="--h:52px"></li>
+      <li><img src="assets/clients/night-it-up.png" alt="Night It Up!" class="inv" loading="lazy" width="458" height="700" style="--h:68px"></li>
+      <li><img src="assets/clients/h-tasting-lounge.png" alt="H Tasting Lounge" class="inv" loading="lazy" width="574" height="842" style="--h:68px"></li>
+      <li><img src="assets/clients/oshawa-generals.png" alt="Oshawa Generals" loading="lazy" width="600" height="296" style="--h:52px"></li>
+      <li><img src="assets/clients/vanier-cup.png" alt="Vanier Cup" loading="lazy" width="424" height="723" style="--h:68px"></li>
+      <li><img src="assets/clients/oua.png" alt="Ontario University Athletics" loading="lazy" width="487" height="326" style="--h:60px"></li>
+      <li><img src="assets/clients/ocaa.png" alt="OCAA" loading="lazy" width="285" height="93" style="--h:44px"></li>
+      <li><img src="assets/clients/uoft-athletics.png" alt="University of Toronto Athletics" loading="lazy" width="200" height="235" style="--h:68px"></li>
+      <li><img src="assets/clients/ontario-tech.png" alt="Ontario Tech University" loading="lazy" width="600" height="591" style="--h:60px"></li>
+      <li><img src="assets/clients/durham-college.png" alt="Durham College" loading="lazy" width="556" height="196" style="--h:52px"></li>
+      <li><img src="assets/clients/united-promotions.png" alt="United Boxing Promotions" class="inv" loading="lazy" width="600" height="229" style="--h:52px"></li>
+      <li><img src="assets/clients/thicc-boy.png" alt="Thicc Boy Fight Club" loading="lazy" width="600" height="648" style="--h:60px"></li>
+      <li><img src="assets/clients/lee-baxter-promo.png" alt="Lee Baxter Promotions" loading="lazy" width="600" height="400" style="--h:60px"></li>
+      <li><img src="assets/clients/relikks.png" alt="Relikks Cards &amp; Collectibles" loading="lazy" width="600" height="329" style="--h:52px"></li>
     </ul>
   </section>
 
